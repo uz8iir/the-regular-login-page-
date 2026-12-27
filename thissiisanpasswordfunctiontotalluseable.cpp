@@ -51,6 +51,5 @@ getline (cin >> ws, setpassword );
  clearScreen();
 
 password(setpassword, setusername);
-// cout << " this si the file where i create something new regarding array hopefully inshllah '"<< endl;
 
 }
